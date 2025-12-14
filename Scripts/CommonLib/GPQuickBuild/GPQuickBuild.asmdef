@@ -1,0 +1,10 @@
+{
+    "name": "GPQuickBuild",
+    "references": [
+        "GPCommon"
+    ],
+    "optionalUnityReferences": [],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false
+}

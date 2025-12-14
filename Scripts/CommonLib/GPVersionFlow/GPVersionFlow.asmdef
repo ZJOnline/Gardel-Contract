@@ -1,0 +1,11 @@
+{
+    "name": "GPVersionFlow",
+    "references": [
+        "GPCommon",
+        "GPAssetContainer"
+    ],
+    "optionalUnityReferences": [],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false
+}

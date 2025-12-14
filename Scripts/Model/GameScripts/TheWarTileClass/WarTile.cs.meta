@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: 7d1cddaf0874e344ca0104793961c6f0
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - m_Sprite: {instanceID: 0}
+  - m_InstancedGameObject: {instanceID: 0}
+  executionOrder: 0
+  icon: {fileID: 2800000, guid: 6c224d50e409c9345a0bfb8320f57904, type: 3}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

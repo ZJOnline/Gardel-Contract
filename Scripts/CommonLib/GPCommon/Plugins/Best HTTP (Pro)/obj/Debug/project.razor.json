@@ -1,0 +1,14 @@
+{
+  "ProjectFilePath": "c:\\Users\\47613\\Documents\\Repositories\\g03_ssd\\Code\\g03_client\\Assets\\HYZClientFrameworks\\GPCommon\\Plugins\\Best HTTP (Pro)\\Unity 5.x and up - UWP.csproj",
+  "TargetFramework": "v4.6",
+  "TagHelpers": [],
+  "Configuration": {
+    "ConfigurationName": "UnsupportedRazor",
+    "LanguageVersion": "1.0",
+    "Extensions": [
+      {
+        "ExtensionName": "UnsupportedRazorExtension"
+      }
+    ]
+  }
+}

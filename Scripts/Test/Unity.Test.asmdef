@@ -1,0 +1,17 @@
+{
+    "name": "Test",
+    "references": [
+        "Unity.Model",
+        "Unity.Hotfix"
+    ],
+    "optionalUnityReferences": [
+        "TestAssemblies"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": []
+}

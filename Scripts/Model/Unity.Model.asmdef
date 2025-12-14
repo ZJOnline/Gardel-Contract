@@ -1,0 +1,27 @@
+{
+    "name": "Unity.Model",
+    "references": [
+        "Unity.ThirdParty",
+        "Cinemachine",
+        "GPCommon",
+        "GPVersionFlow",
+        "GPQuickBuild",
+        "GPDebugconsole",
+        "spine-unity",
+        "GPPlatform",
+        "Coffee.UIParticle",
+        "UnityEngine.Advertisements",
+        "Unity.2dExtra",
+        "Google.Play.AssetDelivery",
+        "AppsFlyer",
+        "UnityEngine.Purchasing"
+    ],
+    "optionalUnityReferences": [],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": true,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": []
+}

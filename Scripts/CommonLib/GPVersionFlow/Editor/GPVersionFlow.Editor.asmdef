@@ -1,0 +1,16 @@
+{
+    "name": "GPVersionFlow.Editor",
+    "references": [
+        "GPCommon",
+        "GPVersionFlow",
+        "GPCommon.Editor",
+        "GPAssetContainer.Editor",
+        "GPAssetContainer"
+    ],
+    "optionalUnityReferences": [],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false
+}

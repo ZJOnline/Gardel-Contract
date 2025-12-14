@@ -1,0 +1,25 @@
+using System.Collections.Generic;
+using ExcelModelBase;
+using FightLogic_Model.Scripts.Core.Math.FixedPoint;
+
+namespace Excel
+{
+    public class TrainingShopItem : ConfigBase
+    {
+        /// <summary> 道具ID * </summary>
+        public int id;
+        /// <summary> 类型(1buff 2魔灵)  </summary>
+        public int buff;
+
+		public override object GetKey(string keyName)
+		{
+			switch(keyName)
+			{
+				case "id":
+					return id;
+				default:
+					return null;
+			}
+		}
+    }
+}

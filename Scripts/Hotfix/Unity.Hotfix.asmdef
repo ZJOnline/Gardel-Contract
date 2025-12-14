@@ -1,0 +1,27 @@
+{
+    "name": "Unity.Hotfix",
+    "references": [
+        "Unity.Model",
+        "Unity.ThirdParty",
+        "GPCommon",
+        "GPQuickBuild",
+        "GPPlatform",
+        "spine-unity",
+        "Cinemachine",
+        "GPDebugconsole",
+        "Coffee.UIParticle",
+        "UnityEngine.Advertisements",
+        "Unity.2dExtra",
+        "UnityEngine.Purchasing"
+    ],
+    "optionalUnityReferences": [],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": true,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": []
+}

@@ -1,0 +1,27 @@
+using System.Collections.Generic;
+using ExcelModelBase;
+using FightLogic_Model.Scripts.Core.Math.FixedPoint;
+
+namespace Excel
+{
+    public class BuffTriggerTarget : ConfigBase
+    {
+        /// <summary> 主键 * </summary>
+        public int id;
+        /// <summary> 筛选条件  </summary>
+        public List<List<int>> condition;
+        /// <summary> 优先级  </summary>
+        public List<int> priority;
+
+		public override object GetKey(string keyName)
+		{
+			switch(keyName)
+			{
+				case "id":
+					return id;
+				default:
+					return null;
+			}
+		}
+    }
+}

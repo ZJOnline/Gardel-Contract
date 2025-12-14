@@ -1,0 +1,21 @@
+{
+    "name": "GPQuickBuild.Editor",
+    "references": [
+        "GPCommon",
+        "GPCommon.Editor",
+        "GPQuickBuild",
+        "Google.Android.AppBundle.Editor",
+        "GPAssetContainer",
+        "GPAssetContainer.Editor"
+    ],
+    "optionalUnityReferences": [],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": []
+}

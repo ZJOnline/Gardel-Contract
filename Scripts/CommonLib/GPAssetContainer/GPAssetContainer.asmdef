@@ -1,0 +1,10 @@
+{
+    "name": "GPAssetContainer",
+    "references": [
+        "GPCommon"
+    ],
+    "optionalUnityReferences": [],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false
+}

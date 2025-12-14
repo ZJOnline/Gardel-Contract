@@ -1,0 +1,10 @@
+{
+    "name": "GPDebugconsole",
+    "references": [
+        "GPCommon"
+    ],
+    "optionalUnityReferences": [],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false
+}

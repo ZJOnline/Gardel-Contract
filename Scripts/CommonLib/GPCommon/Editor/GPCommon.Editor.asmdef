@@ -1,0 +1,12 @@
+{
+    "name": "GPCommon.Editor",
+    "references": [
+        "GPCommon"
+    ],
+    "optionalUnityReferences": [],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false
+}

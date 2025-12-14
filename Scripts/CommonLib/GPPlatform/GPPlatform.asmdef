@@ -1,0 +1,17 @@
+{
+    "name": "GPPlatform",
+    "references": [
+        "GPCommon",
+        "AppsFlyer",
+        "PushHttp",
+        "Unity.ThirdParty"
+    ],
+    "optionalUnityReferences": [],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": []
+}
